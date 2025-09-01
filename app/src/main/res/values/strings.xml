@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+    <string name="logo">Weather in the city</string>
+    <string name="hint_user_field">Enter city name</string>
+    <string name="main_btn">Get Weather</string>
+    <string name="no_user_input">Enter Text</string>
+    <string name="result_waiting">Wait...</string>
+    <string name="result_error">Failed to retrieve data</string>
+</resources>
